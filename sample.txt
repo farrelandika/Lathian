@@ -1,1 +1,1 @@
-Halo, ini file latihan Git.
+Halo dari branch master.
